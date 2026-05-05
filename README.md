@@ -22,8 +22,6 @@ Fitur utama yang diterapkan adalah operasi CRUD (Create, Read, Update, Delete).
 1. Import file `database_backup.sql` ke dalam phpMyAdmin
 2. Jalankan server lokal seperti XAMPP atau Laragon
 3. Letakkan folder project ke dalam direktori `htdocs`
-4. Buka browser dan akses:
-   http://localhost/uts_60324066
 
 ## Struktur File
 
