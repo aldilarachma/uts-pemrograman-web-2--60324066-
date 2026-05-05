@@ -35,4 +35,4 @@ Fitur utama yang diterapkan adalah operasi CRUD (Create, Read, Update, Delete).
 
 ## Repository
 
-https://github.com/username/uts-pemrograman-web-2-60324066
+https://github.com/aldilarachma/uts-pemrograman-web-2--60324066-
